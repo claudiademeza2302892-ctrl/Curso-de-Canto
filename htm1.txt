@@ -1,0 +1,13 @@
+<htm1>
+<head>
+<title>curso</title>
+</head>
+<div>
+<div><hl>encabezado</hl> </div>
+<div><hl>menu</hl> </div>
+<div><hl>imagen1</hl> </div>
+<div><hl>imagen2</hl> </div>
+<div><hl>pie de pagina</hl> </div>
+</div>
+</body>
+</html>
